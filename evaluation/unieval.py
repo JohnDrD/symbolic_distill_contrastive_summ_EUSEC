@@ -8,13 +8,13 @@ from metric.evaluator import get_evaluator
 
 
 def load_json(filename):
-    with open(filename, "r") as file:
+    with open(filename, "r", encoding="utf-8") as file:
         return json.load(file)
 
 
 def load_jsonl(filename):
     lines = []
-    with open(filename, "r") as file:
+    with open(filename, "r", encoding="utf-8") as file:
         for line in file:
             lines.append(json.loads(line))
     return lines

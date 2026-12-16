@@ -17,8 +17,7 @@ from typing import *
 from torch import nn
 from torch.nn import CrossEntropyLoss
 from torch.utils.data import DataLoader, Dataset
-from transformers import Trainer, is_torch_tpu_available, PretrainedConfig, TrainerState, Seq2SeqTrainer, \
-    is_datasets_available
+from transformers import Trainer, PretrainedConfig, TrainerState, Seq2SeqTrainer
 from transformers.file_utils import (
     CONFIG_NAME,
     WEIGHTS_NAME, is_apex_available, is_sagemaker_dp_enabled, is_sagemaker_mp_enabled

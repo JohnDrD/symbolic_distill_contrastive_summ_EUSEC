@@ -8,7 +8,7 @@ from transformers import PegasusTokenizerFast, PegasusForConditionalGeneration
 
 def load_jsonl(filename):
     records = []
-    with open(filename, 'r') as file:
+    with open(filename, "r", encoding="utf-8") as file:
         for line in file:
             records.append(json.loads(line))
     return records

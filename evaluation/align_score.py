@@ -5,16 +5,11 @@ from alignscore import AlignScore
 
 
 def load_jsonl(filename):
-    lines = []
-    with open(filename, "r") as file:
+    records = []
+    with open(filename, "r", encoding="utf-8") as file:
         for line in file:
-            lines.append(json.loads(line))
-    return lines
-
-
-def load_json(filename):
-    with open(filename, "r") as file:
-        return json.load(file)
+            records.append(json.loads(line))
+    return records
 
 
 if __name__ == "__main__":
